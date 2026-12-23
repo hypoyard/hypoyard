@@ -1,4 +1,4 @@
-# HYPOYARD
+# HYPOYARD – AI Business Automation & Autonomous AI Agents
 
 ### Hypothesis Yard — Building practical businesses with AI employees.
 
