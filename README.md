@@ -2,11 +2,11 @@
 
 ### Hypothesis Yard — Building practical businesses with AI employees.
 
-<p align="center">
+<p>
   <strong>Less repetitive work. Better business ideas. Accountable AI.</strong>
 </p>
 
-<p align="center">
+<p>
   <a href="https://hypoyard.com">Website</a> ·
   <a href="https://hypoyard.com">How We Work</a> ·
   <a href="mailto:support@hypoyard.com">Contact</a>
